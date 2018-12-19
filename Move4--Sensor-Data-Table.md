@@ -1,8 +1,8 @@
 Welcome to the flutter-plugins wiki!
 Move 4 Sensor 
 
-- Body postion 
-- Met levele
+- Body position 
+- Met level
 - Step Count
 - Tap Marker
 - Charging
