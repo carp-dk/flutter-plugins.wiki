@@ -71,6 +71,13 @@ State what has been done in the update you are publishing, example:
 * Updated the API to take a list of types rather than a single type, when requesting health data.
 ```
 
+#### Example application
+You must provide an example to demonstrate how the package or plugin can be used. Often this is done by making a Flutter application which uses the plugin/package to produce some result. This example application is located in `<package name>/example`. For plugins, this application is auto generated, but for packages you must do this yourself. This can be done with:
+
+```bash
+flutter create example
+```
+
 #### Publishing
 Run the following command in the root of the project:
 ```
