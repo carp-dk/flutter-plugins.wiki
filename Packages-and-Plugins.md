@@ -1,16 +1,22 @@
 The role of these _packages_ and _plugins_ is largely to allow the programmer to infer the user's state/context, using a high level of abstraction. TOD
 
-TODO: 
-* Add new intellij/VS code guide for creating a new plugin
-* Add links
-
 ## What is a package?
 A Flutter project containing Dart source code exclusively. An example of this is the weather package which produces weather forecasts by querying a web server.
+
+### Generating a new package from template
+```bash
+flutter create --org dk.cachet --template=package hello_world_package
+```
 
 ## What is a plugin?
 A Flutter project containing Dart source code as well as native iOS and Android code. An example of this is the Health plugin which queries the native APIs (Apple HealthKit and Google Fit) to read the user's health data.
 
 For plugins, the sensor data readings are performed natively and then sent to the Dart source code, where the results are processed afterward. Processing can include streamlining the sensor data such that the results and formats are the same on both platforms. 
+
+### Generating a new plugin from template
+```bash
+flutter create --org dk.cachet --template=plugin --platforms=android,ios -i swift -a kotlin hello_world_plugin
+```
 
 ## Making a package/plugin
 #### File structure of the source code
