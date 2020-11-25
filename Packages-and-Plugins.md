@@ -18,6 +18,8 @@ For plugins, the sensor data readings are performed natively and then sent to th
 flutter create --org dk.cachet --template=plugin --platforms=android,ios -i swift -a kotlin hello_world_plugin
 ```
 
+Note, you can exchange kotlin for java if you want. I don't recommend using obj-c instead of swift, however.
+
 ## Making a package/plugin
 #### File structure of the source code
 Make src directory inside the lib directory which contains all the source code. Inside lib should also be a dart file named after the plugin/package, ex `health`:
