@@ -1,4 +1,4 @@
-The role of these _packages_ and _plugins_ is largely to allow the programmer to infer the user's state/context, using a high level of abstraction. TOD
+The role of these _packages_ and _plugins_ is largely to allow the programmer to infer the user's state/context, using a high level of abstraction.
 
 ## What is a package?
 A Flutter project containing Dart source code exclusively. An example of this is the weather package which produces weather forecasts by querying a web server.
