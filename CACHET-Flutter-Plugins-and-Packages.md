@@ -15,7 +15,7 @@ For plugins, the sensor data readings are performed natively and then sent to th
 
 ### Generating a new plugin from template
 ```bash
-flutter create --org dk.cachet --template=plugin --platforms=android,ios -i swift -a kotlin hello_world_plugin
+flutter create --org dk.cachet --template=plugin --platforms=android,ios -i swift -a java hello_world_plugin
 ```
 
 Note, you can exchange kotlin for java if you want. I don't recommend using obj-c instead of swift, however.
